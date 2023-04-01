@@ -1,0 +1,1 @@
+https://carl-demelo.atlassian.net/wiki/spaces/~5c803d30386dc225dd18e52b/pages/262145/Playing+with+OpenAI+in+PowerShell
